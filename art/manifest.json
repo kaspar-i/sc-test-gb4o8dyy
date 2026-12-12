@@ -1,0 +1,3393 @@
+{
+ "style": "civic poster: flat shapes, ink/cream/gold palette plus one accent per theme, no text",
+ "generator": "tools/art/paint.py (code-drawn, Python Pillow)",
+ "licence": "original work of the Statecraft project; no third-party assets",
+ "evaluator": "tools/art/evaluate.py + manual review in tools/art/review.json",
+ "pictures": [
+  {
+   "id": "markets",
+   "kind": "card",
+   "file": "/art/markets.webp",
+   "prompt": "a falling price arrow over a city skyline, scattered coins",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "n/a",
+   "auto": {
+    "bytes": 7864,
+    "width": 480,
+    "height": 270,
+    "size": true,
+    "contrast": 39.2,
+    "edge": 22.4,
+    "legible": true,
+    "saturation": 121.8,
+    "palette_share": 0.85,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at card size; no text or logos; no real place or person",
+    "note": "falling arrow reads at once"
+   },
+   "kept": true
+  },
+  {
+   "id": "factory",
+   "kind": "card",
+   "file": "/art/factory.webp",
+   "prompt": "a closed factory with cold chimneys and a locked gate, small figures outside",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "n/a",
+   "auto": {
+    "bytes": 2902,
+    "width": 480,
+    "height": 270,
+    "size": true,
+    "contrast": 38.6,
+    "edge": 13.2,
+    "legible": true,
+    "saturation": 73.1,
+    "palette_share": 0.69,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at card size; no text or logos; no real place or person",
+    "note": "cold chimneys, gate; muted on purpose"
+   },
+   "kept": true
+  },
+  {
+   "id": "strike",
+   "kind": "card",
+   "file": "/art/strike.webp",
+   "prompt": "a crowd of workers with blank placards and raised fists in front of a factory",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "n/a",
+   "auto": {
+    "bytes": 5666,
+    "width": 480,
+    "height": 270,
+    "size": true,
+    "contrast": 39.3,
+    "edge": 13.6,
+    "legible": true,
+    "saturation": 159.7,
+    "palette_share": 0.72,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at card size; no text or logos; no real place or person",
+    "note": "crowd with blank placards reads as a strike"
+   },
+   "kept": true
+  },
+  {
+   "id": "protest",
+   "kind": "card",
+   "file": "/art/protest.webp",
+   "prompt": "a night crowd with lights and blank banners before a domed parliament",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "n/a",
+   "auto": {
+    "bytes": 6046,
+    "width": 480,
+    "height": 270,
+    "size": true,
+    "contrast": 35.3,
+    "edge": 26.9,
+    "legible": true,
+    "saturation": 99.7,
+    "palette_share": 0.84,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at card size; no text or logos; no real place or person",
+    "note": "night crowd; dome visible after the second pass"
+   },
+   "kept": true
+  },
+  {
+   "id": "scandal",
+   "kind": "card",
+   "file": "/art/scandal.webp",
+   "prompt": "camera flashes and loose papers flying around a spotlit door",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "n/a",
+   "auto": {
+    "bytes": 6156,
+    "width": 480,
+    "height": 270,
+    "size": true,
+    "contrast": 67.4,
+    "edge": 20.9,
+    "legible": true,
+    "saturation": 77.9,
+    "palette_share": 0.79,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at card size; no text or logos; no real place or person",
+    "note": "spotlit door, flying papers, flashes; redrawn in pass 2 (the first cone read as a spike)"
+   },
+   "kept": true
+  },
+  {
+   "id": "housing",
+   "kind": "card",
+   "file": "/art/housing.webp",
+   "prompt": "rows of small houses under a crane with a rising arrow",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "n/a",
+   "auto": {
+    "bytes": 6552,
+    "width": 480,
+    "height": 270,
+    "size": true,
+    "contrast": 57.4,
+    "edge": 26.6,
+    "legible": true,
+    "saturation": 113.1,
+    "palette_share": 0.74,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at card size; no text or logos; no real place or person",
+    "note": "rising arrow over houses"
+   },
+   "kept": true
+  },
+  {
+   "id": "drought",
+   "kind": "card",
+   "file": "/art/drought.webp",
+   "prompt": "cracked dry earth, a bare tree and a huge sun",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "n/a",
+   "auto": {
+    "bytes": 3836,
+    "width": 480,
+    "height": 270,
+    "size": true,
+    "contrast": 42.9,
+    "edge": 10.0,
+    "legible": true,
+    "saturation": 151.8,
+    "palette_share": 0.98,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at card size; no text or logos; no real place or person",
+    "note": "cracked earth, bare tree"
+   },
+   "kept": true
+  },
+  {
+   "id": "flood",
+   "kind": "card",
+   "file": "/art/flood.webp",
+   "prompt": "storm clouds, rain and water up to the rooftops",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "n/a",
+   "auto": {
+    "bytes": 7990,
+    "width": 480,
+    "height": 270,
+    "size": true,
+    "contrast": 23.3,
+    "edge": 15.8,
+    "legible": true,
+    "saturation": 101.2,
+    "palette_share": 0.41,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at card size; no text or logos; no real place or person",
+    "note": "contrast raised in pass 2"
+   },
+   "kept": true
+  },
+  {
+   "id": "fire",
+   "kind": "card",
+   "file": "/art/fire.webp",
+   "prompt": "a forest burning under a smoke-red sky",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "n/a",
+   "auto": {
+    "bytes": 8322,
+    "width": 480,
+    "height": 270,
+    "size": true,
+    "contrast": 42.2,
+    "edge": 19.2,
+    "legible": true,
+    "saturation": 152.0,
+    "palette_share": 0.79,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at card size; no text or logos; no real place or person",
+    "note": "forest fire; strong at thumbnail"
+   },
+   "kept": true
+  },
+  {
+   "id": "migration",
+   "kind": "card",
+   "file": "/art/migration.webp",
+   "prompt": "people with bags walking along a road towards a horizon, a boat far off",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "n/a",
+   "auto": {
+    "bytes": 2986,
+    "width": 480,
+    "height": 270,
+    "size": true,
+    "contrast": 36.9,
+    "edge": 11.3,
+    "legible": true,
+    "saturation": 95.6,
+    "palette_share": 0.76,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at card size; no text or logos; no real place or person",
+    "note": "people on a road; no specific nationality shown"
+   },
+   "kept": true
+  },
+  {
+   "id": "military",
+   "kind": "card",
+   "file": "/art/military.webp",
+   "prompt": "jets crossing a cold sky above a line of soldiers",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "n/a",
+   "auto": {
+    "bytes": 3830,
+    "width": 480,
+    "height": 270,
+    "size": true,
+    "contrast": 38.5,
+    "edge": 13.1,
+    "legible": true,
+    "saturation": 60.7,
+    "palette_share": 0.53,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at card size; no text or logos; no real place or person",
+    "note": "jets and soldiers, no insignia"
+   },
+   "kept": true
+  },
+  {
+   "id": "parliament",
+   "kind": "card",
+   "file": "/art/parliament.webp",
+   "prompt": "a domed parliament building in evening light",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "n/a",
+   "auto": {
+    "bytes": 3790,
+    "width": 480,
+    "height": 270,
+    "size": true,
+    "contrast": 47.1,
+    "edge": 21.4,
+    "legible": true,
+    "saturation": 85.1,
+    "palette_share": 0.57,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at card size; no text or logos; no real place or person",
+    "note": "generic dome, no real building copied"
+   },
+   "kept": true
+  },
+  {
+   "id": "energy",
+   "kind": "card",
+   "file": "/art/energy.webp",
+   "prompt": "pylons and power lines over an oil derrick at sunset",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "n/a",
+   "auto": {
+    "bytes": 6964,
+    "width": 480,
+    "height": 270,
+    "size": true,
+    "contrast": 40.1,
+    "edge": 23.6,
+    "legible": true,
+    "saturation": 132.5,
+    "palette_share": 0.8,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at card size; no text or logos; no real place or person",
+    "note": "pylons and derrick"
+   },
+   "kept": true
+  },
+  {
+   "id": "health",
+   "kind": "card",
+   "file": "/art/health.webp",
+   "prompt": "a hospital with a heart emblem and an ambulance light",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "n/a",
+   "auto": {
+    "bytes": 3306,
+    "width": 480,
+    "height": 270,
+    "size": true,
+    "contrast": 64.1,
+    "edge": 15.7,
+    "legible": true,
+    "saturation": 65.3,
+    "palette_share": 0.59,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at card size; no text or logos; no real place or person",
+    "note": "heart emblem instead of a red cross (protected emblem)"
+   },
+   "kept": true
+  },
+  {
+   "id": "press",
+   "kind": "card",
+   "file": "/art/press.webp",
+   "prompt": "stacks of newspapers with blank columns and a microphone",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "n/a",
+   "auto": {
+    "bytes": 4212,
+    "width": 480,
+    "height": 270,
+    "size": true,
+    "contrast": 68.8,
+    "edge": 41.7,
+    "legible": true,
+    "saturation": 43.6,
+    "palette_share": 0.42,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at card size; no text or logos; no real place or person",
+    "note": "blank columns, no lettering; simplified in pass 3"
+   },
+   "kept": true
+  },
+  {
+   "id": "trade",
+   "kind": "card",
+   "file": "/art/trade.webp",
+   "prompt": "a container port with cranes and a cargo ship",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "n/a",
+   "auto": {
+    "bytes": 3238,
+    "width": 480,
+    "height": 270,
+    "size": true,
+    "contrast": 44.6,
+    "edge": 24.1,
+    "legible": true,
+    "saturation": 103.7,
+    "palette_share": 0.27,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at card size; no text or logos; no real place or person",
+    "note": "port and container ship"
+   },
+   "kept": true
+  },
+  {
+   "id": "tech",
+   "kind": "card",
+   "file": "/art/tech.webp",
+   "prompt": "glass towers and server lights with circuit lines",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "n/a",
+   "auto": {
+    "bytes": 10920,
+    "width": 480,
+    "height": 270,
+    "size": true,
+    "contrast": 26.4,
+    "edge": 34.5,
+    "legible": true,
+    "saturation": 160.8,
+    "palette_share": 0.75,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at card size; no text or logos; no real place or person",
+    "note": "towers and circuit lines"
+   },
+   "kept": true
+  },
+  {
+   "id": "centralbank",
+   "kind": "card",
+   "file": "/art/centralbank.webp",
+   "prompt": "a classical bank with columns and a heavy vault door",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "n/a",
+   "auto": {
+    "bytes": 3588,
+    "width": 480,
+    "height": 270,
+    "size": true,
+    "contrast": 54.9,
+    "edge": 33.0,
+    "legible": true,
+    "saturation": 66.6,
+    "palette_share": 0.52,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at card size; no text or logos; no real place or person",
+    "note": "columned bank, coins"
+   },
+   "kept": true
+  },
+  {
+   "id": "pensions",
+   "kind": "card",
+   "file": "/art/pensions.webp",
+   "prompt": "older people on a park bench beside a large clock",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "n/a",
+   "auto": {
+    "bytes": 4628,
+    "width": 480,
+    "height": 270,
+    "size": true,
+    "contrast": 49.6,
+    "edge": 28.6,
+    "legible": true,
+    "saturation": 67.0,
+    "palette_share": 0.7,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at card size; no text or logos; no real place or person",
+    "note": "older people on a bench, clock"
+   },
+   "kept": true
+  },
+  {
+   "id": "farm",
+   "kind": "card",
+   "file": "/art/farm.webp",
+   "prompt": "tractors lined across a road in front of wide fields",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "n/a",
+   "auto": {
+    "bytes": 5418,
+    "width": 480,
+    "height": 270,
+    "size": true,
+    "contrast": 43.7,
+    "edge": 11.4,
+    "legible": true,
+    "saturation": 72.7,
+    "palette_share": 0.2,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at card size; no text or logos; no real place or person",
+    "note": "tractors across a road"
+   },
+   "kept": true
+  },
+  {
+   "id": "police",
+   "kind": "card",
+   "file": "/art/police.webp",
+   "prompt": "police lights and a cordon at night on a hillside street",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "n/a",
+   "auto": {
+    "bytes": 5786,
+    "width": 480,
+    "height": 270,
+    "size": true,
+    "contrast": 50.6,
+    "edge": 17.1,
+    "legible": true,
+    "saturation": 118.1,
+    "palette_share": 0.89,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at card size; no text or logos; no real place or person",
+    "note": "redrawn in pass 2: car, lights, cordon"
+   },
+   "kept": true
+  },
+  {
+   "id": "vigil",
+   "kind": "card",
+   "file": "/art/vigil.webp",
+   "prompt": "candles and flowers at a quiet evening vigil",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "n/a",
+   "auto": {
+    "bytes": 6450,
+    "width": 480,
+    "height": 270,
+    "size": true,
+    "contrast": 31.4,
+    "edge": 10.3,
+    "legible": true,
+    "saturation": 87.6,
+    "palette_share": 0.92,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at card size; no text or logos; no real place or person",
+    "note": "candles and flowers; used for violent tragedies instead of showing violence"
+   },
+   "kept": true
+  },
+  {
+   "id": "transport",
+   "kind": "card",
+   "file": "/art/transport.webp",
+   "prompt": "a passenger plane over a train and a truck on the road",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "n/a",
+   "auto": {
+    "bytes": 4638,
+    "width": 480,
+    "height": 270,
+    "size": true,
+    "contrast": 47.3,
+    "edge": 20.7,
+    "legible": true,
+    "saturation": 74.0,
+    "palette_share": 0.16,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at card size; no text or logos; no real place or person",
+    "note": "plane, train, truck"
+   },
+   "kept": true
+  },
+  {
+   "id": "election",
+   "kind": "card",
+   "file": "/art/election.webp",
+   "prompt": "voters queue towards a ballot box under bunting",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "n/a",
+   "auto": {
+    "bytes": 5060,
+    "width": 480,
+    "height": 270,
+    "size": true,
+    "contrast": 51.3,
+    "edge": 14.3,
+    "legible": true,
+    "saturation": 72.0,
+    "palette_share": 0.25,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at card size; no text or logos; no real place or person",
+    "note": "ballot box, queue, bunting"
+   },
+   "kept": true
+  },
+  {
+   "id": "budget",
+   "kind": "card",
+   "file": "/art/budget.webp",
+   "prompt": "a bare treasury table with a cracked piggy bank and receipts",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "n/a",
+   "auto": {
+    "bytes": 3352,
+    "width": 480,
+    "height": 270,
+    "size": true,
+    "contrast": 40.4,
+    "edge": 10.5,
+    "legible": true,
+    "saturation": 57.6,
+    "palette_share": 0.26,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at card size; no text or logos; no real place or person",
+    "note": "cracked piggy bank"
+   },
+   "kept": true
+  },
+  {
+   "id": "act_summit",
+   "kind": "action",
+   "file": "/art/act_summit.webp",
+   "prompt": "two leaders shaking hands across a table with blank flags",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "n/a",
+   "auto": {
+    "bytes": 3456,
+    "width": 480,
+    "height": 270,
+    "size": true,
+    "contrast": 38.9,
+    "edge": 19.7,
+    "legible": true,
+    "saturation": 60.9,
+    "palette_share": 0.25,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at card size; no text or logos; no real place or person",
+    "note": "handshake, two blank flags"
+   },
+   "kept": true
+  },
+  {
+   "id": "act_address",
+   "kind": "action",
+   "file": "/art/act_address.webp",
+   "prompt": "a podium with microphones facing a television camera",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "n/a",
+   "auto": {
+    "bytes": 3282,
+    "width": 480,
+    "height": 270,
+    "size": true,
+    "contrast": 26.6,
+    "edge": 16.1,
+    "legible": true,
+    "saturation": 95.0,
+    "palette_share": 0.26,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at card size; no text or logos; no real place or person",
+    "note": "podium and cameras; recoloured to the house navy in pass 3"
+   },
+   "kept": true
+  },
+  {
+   "id": "act_campaign",
+   "kind": "action",
+   "file": "/art/act_campaign.webp",
+   "prompt": "a campaign bus with bunting rolling past a cheering crowd",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "n/a",
+   "auto": {
+    "bytes": 4090,
+    "width": 480,
+    "height": 270,
+    "size": true,
+    "contrast": 49.7,
+    "edge": 22.6,
+    "legible": true,
+    "saturation": 108.1,
+    "palette_share": 0.78,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at card size; no text or logos; no real place or person",
+    "note": "campaign bus and crowd"
+   },
+   "kept": true
+  },
+  {
+   "id": "act_pact",
+   "kind": "action",
+   "file": "/art/act_pact.webp",
+   "prompt": "three figures around a round table, hands joined in the middle",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "n/a",
+   "auto": {
+    "bytes": 4228,
+    "width": 480,
+    "height": 270,
+    "size": true,
+    "contrast": 39.0,
+    "edge": 18.5,
+    "legible": true,
+    "saturation": 59.1,
+    "palette_share": 0.23,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at card size; no text or logos; no real place or person",
+    "note": "three hands joined"
+   },
+   "kept": true
+  },
+  {
+   "id": "act_controls",
+   "kind": "action",
+   "file": "/art/act_controls.webp",
+   "prompt": "a heavy vault door with a padlock and stacked coins",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "n/a",
+   "auto": {
+    "bytes": 3256,
+    "width": 480,
+    "height": 270,
+    "size": true,
+    "contrast": 34.4,
+    "edge": 17.7,
+    "legible": true,
+    "saturation": 57.7,
+    "palette_share": 0.55,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at card size; no text or logos; no real place or person",
+    "note": "vault and padlock"
+   },
+   "kept": true
+  },
+  {
+   "id": "act_disperse",
+   "kind": "action",
+   "file": "/art/act_disperse.webp",
+   "prompt": "a line of riot shields facing a scattering crowd in tear-gas haze",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "n/a",
+   "auto": {
+    "bytes": 5204,
+    "width": 480,
+    "height": 270,
+    "size": true,
+    "contrast": 40.7,
+    "edge": 17.9,
+    "legible": true,
+    "saturation": 80.6,
+    "palette_share": 0.69,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at card size; no text or logos; no real place or person",
+    "note": "shields and haze; recoloured in pass 2"
+   },
+   "kept": true
+  },
+  {
+   "id": "act_credit",
+   "kind": "action",
+   "file": "/art/act_credit.webp",
+   "prompt": "coins streaming from a bank to houses and a factory",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "n/a",
+   "auto": {
+    "bytes": 4268,
+    "width": 480,
+    "height": 270,
+    "size": true,
+    "contrast": 56.8,
+    "edge": 21.5,
+    "legible": true,
+    "saturation": 66.7,
+    "palette_share": 0.3,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at card size; no text or logos; no real place or person",
+    "note": "coins flowing to homes and a factory"
+   },
+   "kept": true
+  },
+  {
+   "id": "act_emergency",
+   "kind": "action",
+   "file": "/art/act_emergency.webp",
+   "prompt": "a red-lit parliament with sirens and barriers",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "n/a",
+   "auto": {
+    "bytes": 4744,
+    "width": 480,
+    "height": 270,
+    "size": true,
+    "contrast": 27.5,
+    "edge": 9.4,
+    "legible": true,
+    "saturation": 140.6,
+    "palette_share": 0.87,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at card size; no text or logos; no real place or person",
+    "note": "red-lit parliament, barriers"
+   },
+   "kept": true
+  },
+  {
+   "id": "act_muzzle",
+   "kind": "action",
+   "file": "/art/act_muzzle.webp",
+   "prompt": "newspapers bound shut with tape and a padlock",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "n/a",
+   "auto": {
+    "bytes": 4808,
+    "width": 480,
+    "height": 270,
+    "size": true,
+    "contrast": 73.2,
+    "edge": 34.1,
+    "legible": true,
+    "saturation": 99.8,
+    "palette_share": 0.72,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at card size; no text or logos; no real place or person",
+    "note": "taped newspapers, padlock; simplified in pass 3"
+   },
+   "kept": true
+  },
+  {
+   "id": "stunt_borderDawn",
+   "kind": "action",
+   "file": "/art/stunt_borderDawn.webp",
+   "prompt": "a leader in a field jacket with border guards at a fence at dawn",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "n/a",
+   "auto": {
+    "bytes": 4406,
+    "width": 480,
+    "height": 270,
+    "size": true,
+    "contrast": 33.1,
+    "edge": 28.6,
+    "legible": true,
+    "saturation": 60.5,
+    "palette_share": 0.34,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at card size; no text or logos; generic figures, resembles no real person",
+    "note": "fence at dawn, leader in a field jacket enlarged in pass 2; no insignia or flags"
+   },
+   "kept": true
+  },
+  {
+   "id": "stunt_stormBoots",
+   "kind": "action",
+   "file": "/art/stunt_stormBoots.webp",
+   "prompt": "a leader in rubber boots giving orders in a flooded street",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "n/a",
+   "auto": {
+    "bytes": 7548,
+    "width": 480,
+    "height": 270,
+    "size": true,
+    "contrast": 29.0,
+    "edge": 20.8,
+    "legible": true,
+    "saturation": 90.2,
+    "palette_share": 0.34,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at card size; no text or logos; generic figures, resembles no real person",
+    "note": "orange jacket and boots in a flooded street"
+   },
+   "kept": true
+  },
+  {
+   "id": "stunt_securityLive",
+   "kind": "action",
+   "file": "/art/stunt_securityLive.webp",
+   "prompt": "a leader chairing a meeting at a long table before screens and a camera",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "n/a",
+   "auto": {
+    "bytes": 2700,
+    "width": 480,
+    "height": 270,
+    "size": true,
+    "contrast": 23.9,
+    "edge": 10.9,
+    "legible": true,
+    "saturation": 127.6,
+    "palette_share": 0.87,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at card size; no text or logos; generic figures, resembles no real person",
+    "note": "screens with plain lines, no text"
+   },
+   "kept": true
+  },
+  {
+   "id": "stunt_hecklers",
+   "kind": "action",
+   "file": "/art/stunt_hecklers.webp",
+   "prompt": "a leader with a raised hand facing a crowd with blank placards",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "n/a",
+   "auto": {
+    "bytes": 5400,
+    "width": 480,
+    "height": 270,
+    "size": true,
+    "contrast": 33.3,
+    "edge": 6.9,
+    "legible": true,
+    "saturation": 140.2,
+    "palette_share": 0.83,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at card size; no text or logos; generic figures, resembles no real person",
+    "note": "raised hand facing a crowd with blank placards"
+   },
+   "kept": true
+  },
+  {
+   "id": "stunt_taxReturns",
+   "kind": "action",
+   "file": "/art/stunt_taxReturns.webp",
+   "prompt": "a stack of open papers under a large magnifying glass",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "n/a",
+   "auto": {
+    "bytes": 4632,
+    "width": 480,
+    "height": 270,
+    "size": true,
+    "contrast": 53.5,
+    "edge": 26.6,
+    "legible": true,
+    "saturation": 33.6,
+    "palette_share": 0.34,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at card size; no text or logos; generic figures, resembles no real person",
+    "note": "papers with blank lines under a magnifier"
+   },
+   "kept": true
+  },
+  {
+   "id": "stunt_townHall",
+   "kind": "action",
+   "file": "/art/stunt_townHall.webp",
+   "prompt": "a leader with a microphone before rows of citizens in a hall",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "n/a",
+   "auto": {
+    "bytes": 5558,
+    "width": 480,
+    "height": 270,
+    "size": true,
+    "contrast": 41.2,
+    "edge": 15.0,
+    "legible": true,
+    "saturation": 83.9,
+    "palette_share": 0.27,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at card size; no text or logos; generic figures, resembles no real person",
+    "note": "rows of citizens, leader with a microphone"
+   },
+   "kept": true
+  },
+  {
+   "id": "stunt_radioHour",
+   "kind": "action",
+   "file": "/art/stunt_radioHour.webp",
+   "prompt": "a studio microphone, headphones and an on-air lamp",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "n/a",
+   "auto": {
+    "bytes": 2568,
+    "width": 480,
+    "height": 270,
+    "size": true,
+    "contrast": 21.4,
+    "edge": 11.1,
+    "legible": true,
+    "saturation": 53.6,
+    "palette_share": 0.95,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at card size; no text or logos; generic figures, resembles no real person",
+    "note": "microphone, headphones, on-air lamp without lettering"
+   },
+   "kept": true
+  },
+  {
+   "id": "stunt_mistake",
+   "kind": "action",
+   "file": "/art/stunt_mistake.webp",
+   "prompt": "a leader alone at a lectern under one spotlight, cameras in the dark",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "n/a",
+   "auto": {
+    "bytes": 1582,
+    "width": 480,
+    "height": 270,
+    "size": true,
+    "contrast": 21.0,
+    "edge": 5.2,
+    "legible": true,
+    "saturation": 96.0,
+    "palette_share": 0.98,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at card size; no text or logos; generic figures, resembles no real person",
+    "note": "lone lectern under a spotlight"
+   },
+   "kept": true
+  },
+  {
+   "id": "stunt_nightShift",
+   "kind": "action",
+   "file": "/art/stunt_nightShift.webp",
+   "prompt": "a leader in scrubs with nurses in a night-time hospital corridor",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "n/a",
+   "auto": {
+    "bytes": 2336,
+    "width": 480,
+    "height": 270,
+    "size": true,
+    "contrast": 41.1,
+    "edge": 13.5,
+    "legible": true,
+    "saturation": 119.6,
+    "palette_share": 0.71,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at card size; no text or logos; generic figures, resembles no real person",
+    "note": "scrubs in a night corridor, heart emblem (no red cross)"
+   },
+   "kept": true
+  },
+  {
+   "id": "stunt_foodBank",
+   "kind": "action",
+   "file": "/art/stunt_foodBank.webp",
+   "prompt": "a leader in an apron serving at a food bank table, people queueing",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "n/a",
+   "auto": {
+    "bytes": 3414,
+    "width": 480,
+    "height": 270,
+    "size": true,
+    "contrast": 50.7,
+    "edge": 21.9,
+    "legible": true,
+    "saturation": 85.4,
+    "palette_share": 0.74,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at card size; no text or logos; generic figures, resembles no real person",
+    "note": "apron, crates, a queue"
+   },
+   "kept": true
+  },
+  {
+   "id": "stunt_careHome",
+   "kind": "action",
+   "file": "/art/stunt_careHome.webp",
+   "prompt": "a leader and an older resident sharing tea in a sunny care-home room",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "n/a",
+   "auto": {
+    "bytes": 2282,
+    "width": 480,
+    "height": 270,
+    "size": true,
+    "contrast": 52.2,
+    "edge": 11.9,
+    "legible": true,
+    "saturation": 73.4,
+    "palette_share": 0.77,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at card size; no text or logos; generic figures, resembles no real person",
+    "note": "tea with a resident; figures enlarged in pass 2"
+   },
+   "kept": true
+  },
+  {
+   "id": "stunt_readSchool",
+   "kind": "action",
+   "file": "/art/stunt_readSchool.webp",
+   "prompt": "a leader reading a picture book to children sitting on a classroom rug",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "n/a",
+   "auto": {
+    "bytes": 2568,
+    "width": 480,
+    "height": 270,
+    "size": true,
+    "contrast": 59.5,
+    "edge": 14.4,
+    "legible": true,
+    "saturation": 51.2,
+    "palette_share": 0.92,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at card size; no text or logos; generic figures, resembles no real person",
+    "note": "picture book, children of varied skin tones, blank board"
+   },
+   "kept": true
+  },
+  {
+   "id": "cty_valdoria",
+   "kind": "card",
+   "file": "/art/cty_valdoria.webp",
+   "prompt": "Valdoria: a harbour town under a domed parliament, hills behind",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "n/a",
+   "auto": {
+    "bytes": 5578,
+    "width": 480,
+    "height": 270,
+    "size": true,
+    "contrast": 39.3,
+    "edge": 24.1,
+    "legible": true,
+    "saturation": 84.4,
+    "palette_share": 0.19,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at card size; no text, flags or logos",
+    "note": "fictional harbour town and dome; no flag"
+   },
+   "kept": true
+  },
+  {
+   "id": "cty_us",
+   "kind": "card",
+   "file": "/art/cty_us.webp",
+   "prompt": "a generic domed capitol over a wide plain and a distant skyline",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "n/a",
+   "auto": {
+    "bytes": 3924,
+    "width": 480,
+    "height": 270,
+    "size": true,
+    "contrast": 38.4,
+    "edge": 23.0,
+    "legible": true,
+    "saturation": 61.0,
+    "palette_share": 0.18,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at card size; no text, flags or logos",
+    "note": "generic white dome and plains; resembles no specific building closely enough to be a likeness, no flag"
+   },
+   "kept": true
+  },
+  {
+   "id": "cty_brazil",
+   "kind": "card",
+   "file": "/art/cty_brazil.webp",
+   "prompt": "a tropical coast with steep green hills, palms and a beach city",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "n/a",
+   "auto": {
+    "bytes": 5394,
+    "width": 480,
+    "height": 270,
+    "size": true,
+    "contrast": 45.8,
+    "edge": 19.5,
+    "legible": true,
+    "saturation": 117.8,
+    "palette_share": 0.19,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at card size; no text, flags or logos",
+    "note": "generic tropical coast and green hills; no landmark copied"
+   },
+   "kept": true
+  },
+  {
+   "id": "cty_estonia",
+   "kind": "card",
+   "file": "/art/cty_estonia.webp",
+   "prompt": "an old town of spires and red roofs above the sea, pine forest behind",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "n/a",
+   "auto": {
+    "bytes": 10178,
+    "width": 480,
+    "height": 270,
+    "size": true,
+    "contrast": 48.9,
+    "edge": 34.6,
+    "legible": true,
+    "saturation": 75.5,
+    "palette_share": 0.23,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at card size; no text, flags or logos",
+    "note": "generic old-town spires and pines; no specific building"
+   },
+   "kept": true
+  },
+  {
+   "id": "cty_latvia",
+   "kind": "card",
+   "file": "/art/cty_latvia.webp",
+   "prompt": "a river city with an art-nouveau tower and a spire, forest beyond",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "n/a",
+   "auto": {
+    "bytes": 5816,
+    "width": 480,
+    "height": 270,
+    "size": true,
+    "contrast": 43.0,
+    "edge": 23.1,
+    "legible": true,
+    "saturation": 77.1,
+    "palette_share": 0.2,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at card size; no text, flags or logos",
+    "note": "generic river city, a spire and a domed tower; no specific building"
+   },
+   "kept": true
+  },
+  {
+   "id": "cty_canada",
+   "kind": "card",
+   "file": "/art/cty_canada.webp",
+   "prompt": "a lake below snowy mountains, dark pines and a red canoe",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "n/a",
+   "auto": {
+    "bytes": 6360,
+    "width": 480,
+    "height": 270,
+    "size": true,
+    "contrast": 45.0,
+    "edge": 21.7,
+    "legible": true,
+    "saturation": 101.7,
+    "palette_share": 0.24,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheet)",
+    "date": "2026-12-11",
+    "checks": "style fits; reads at card size; no text, flags or logos"
+   },
+   "kept": true
+  },
+  {
+   "id": "cty_germany",
+   "kind": "card",
+   "file": "/art/cty_germany.webp",
+   "prompt": "half-timbered houses on a river, a twin-spired cathedral behind",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "n/a",
+   "auto": {
+    "bytes": 6290,
+    "width": 480,
+    "height": 270,
+    "size": true,
+    "contrast": 54.8,
+    "edge": 26.0,
+    "legible": true,
+    "saturation": 69.7,
+    "palette_share": 0.29,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheet)",
+    "date": "2026-12-11",
+    "checks": "style fits; reads at card size; no text, flags or logos"
+   },
+   "kept": true
+  },
+  {
+   "id": "cty_france",
+   "kind": "card",
+   "file": "/art/cty_france.webp",
+   "prompt": "a river city with stone bridges, a tall iron lattice tower and a hilltop church",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "n/a",
+   "auto": {
+    "bytes": 4528,
+    "width": 480,
+    "height": 270,
+    "size": true,
+    "contrast": 52.4,
+    "edge": 14.8,
+    "legible": true,
+    "saturation": 73.5,
+    "palette_share": 0.3,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheet)",
+    "date": "2026-12-11",
+    "checks": "style fits; reads at card size; no text, flags or logos"
+   },
+   "kept": true
+  },
+  {
+   "id": "hdr_cabinet",
+   "kind": "header",
+   "file": "/art/hdr_cabinet.webp",
+   "prompt": "a long cabinet table with empty chairs under tall windows",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "n/a",
+   "auto": {
+    "bytes": 6122,
+    "width": 960,
+    "height": 240,
+    "size": true,
+    "contrast": 62.0,
+    "edge": 36.8,
+    "legible": true,
+    "saturation": 84.4,
+    "palette_share": 0.82,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at card size; no text or logos; no real place or person",
+    "note": "cabinet table, empty chairs"
+   },
+   "kept": true
+  },
+  {
+   "id": "hdr_parliament",
+   "kind": "header",
+   "file": "/art/hdr_parliament.webp",
+   "prompt": "a wide domed parliament at dusk with flags",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "n/a",
+   "auto": {
+    "bytes": 4226,
+    "width": 960,
+    "height": 240,
+    "size": true,
+    "contrast": 41.5,
+    "edge": 24.0,
+    "legible": true,
+    "saturation": 81.5,
+    "palette_share": 0.64,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at card size; no text or logos; no real place or person",
+    "note": "dome fits after pass 2"
+   },
+   "kept": true
+  },
+  {
+   "id": "hdr_herald",
+   "kind": "header",
+   "file": "/art/hdr_herald.webp",
+   "prompt": "a newsroom desk with fresh newspapers: mastheads, headline bars, photos and columns",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "n/a",
+   "auto": {
+    "bytes": 4252,
+    "width": 960,
+    "height": 240,
+    "size": true,
+    "contrast": 60.9,
+    "edge": 43.6,
+    "legible": true,
+    "saturation": 73.0,
+    "palette_share": 0.4,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at card size; no text or logos; no real place or person",
+    "note": "newsroom: pinned front pages and three papers on a desk (redrawn 2026-12-10, user found the rollers unclear)"
+   },
+   "kept": true
+  },
+  {
+   "id": "hdr_night",
+   "kind": "header",
+   "file": "/art/hdr_night.webp",
+   "prompt": "a city at night with lit windows and searchlights",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "n/a",
+   "auto": {
+    "bytes": 16522,
+    "width": 960,
+    "height": 240,
+    "size": true,
+    "contrast": 15.4,
+    "edge": 17.1,
+    "legible": true,
+    "saturation": 128.0,
+    "palette_share": 1.0,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at card size; no text or logos; no real place or person",
+    "note": "city at night with searchlights"
+   },
+   "kept": true
+  },
+  {
+   "id": "hdr_levers",
+   "kind": "header",
+   "file": "/art/hdr_levers.webp",
+   "prompt": "a control desk of dials and levers before a window on the city",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "n/a",
+   "auto": {
+    "bytes": 8410,
+    "width": 960,
+    "height": 240,
+    "size": true,
+    "contrast": 55.1,
+    "edge": 37.0,
+    "legible": true,
+    "saturation": 58.7,
+    "palette_share": 0.58,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads as a band; no text or logos",
+    "note": "control desk with dials and levers"
+   },
+   "kept": true
+  },
+  {
+   "id": "hdr_society",
+   "kind": "header",
+   "file": "/art/hdr_society.webp",
+   "prompt": "a town square full of different people under bunting",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "n/a",
+   "auto": {
+    "bytes": 14712,
+    "width": 960,
+    "height": 240,
+    "size": true,
+    "contrast": 34.8,
+    "edge": 22.1,
+    "legible": true,
+    "saturation": 104.9,
+    "palette_share": 0.69,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads as a band; no text, flags or symbols; generic figures",
+    "note": "town square crowd with varied skin tones"
+   },
+   "kept": true
+  },
+  {
+   "id": "hdr_start",
+   "kind": "header",
+   "file": "/art/hdr_start.webp",
+   "prompt": "a parliament dome, a crowd, a newspaper and a ballot box under a dawn sky",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "n/a",
+   "auto": {
+    "bytes": 12002,
+    "width": 960,
+    "height": 240,
+    "size": true,
+    "contrast": 51.0,
+    "edge": 30.6,
+    "legible": true,
+    "saturation": 70.8,
+    "palette_share": 0.45,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at card size; no text, flags or logos",
+    "note": "dome at dawn, crowd, newspaper, ballot box"
+   },
+   "kept": true
+  },
+  {
+   "id": "por_m01",
+   "kind": "portrait",
+   "file": "/art/por_m01.webp",
+   "prompt": "stylised fictional bust, man, generated variant 0",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "none: drawn from geometric shapes, no photo or reference of any real person",
+   "auto": {
+    "bytes": 3908,
+    "width": 192,
+    "height": 192,
+    "size": true,
+    "contrast": 59.1,
+    "edge": 8.3,
+    "legible": true,
+    "saturation": 48.3,
+    "palette_share": 0.35,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at 76 px; no text; generic shapes, resembles no real person",
+    "note": "pass 2 fixed long hair that read as a beard"
+   },
+   "kept": true
+  },
+  {
+   "id": "por_f01",
+   "kind": "portrait",
+   "file": "/art/por_f01.webp",
+   "prompt": "stylised fictional bust, woman, generated variant 1",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "none: drawn from geometric shapes, no photo or reference of any real person",
+   "auto": {
+    "bytes": 4224,
+    "width": 192,
+    "height": 192,
+    "size": true,
+    "contrast": 49.1,
+    "edge": 7.8,
+    "legible": true,
+    "saturation": 50.3,
+    "palette_share": 0.38,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at 76 px; no text; generic shapes, resembles no real person",
+    "note": "pass 2 fixed long hair that read as a beard"
+   },
+   "kept": true
+  },
+  {
+   "id": "por_m02",
+   "kind": "portrait",
+   "file": "/art/por_m02.webp",
+   "prompt": "stylised fictional bust, man, generated variant 2",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "none: drawn from geometric shapes, no photo or reference of any real person",
+   "auto": {
+    "bytes": 4368,
+    "width": 192,
+    "height": 192,
+    "size": true,
+    "contrast": 51.8,
+    "edge": 13.3,
+    "legible": true,
+    "saturation": 51.8,
+    "palette_share": 0.2,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at 76 px; no text; generic shapes, resembles no real person",
+    "note": "pass 2 fixed long hair that read as a beard"
+   },
+   "kept": true
+  },
+  {
+   "id": "por_f02",
+   "kind": "portrait",
+   "file": "/art/por_f02.webp",
+   "prompt": "stylised fictional bust, woman, generated variant 3",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "none: drawn from geometric shapes, no photo or reference of any real person",
+   "auto": {
+    "bytes": 4134,
+    "width": 192,
+    "height": 192,
+    "size": true,
+    "contrast": 51.2,
+    "edge": 8.2,
+    "legible": true,
+    "saturation": 60.1,
+    "palette_share": 0.35,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at 76 px; no text; generic shapes, resembles no real person",
+    "note": "pass 2 fixed long hair that read as a beard"
+   },
+   "kept": true
+  },
+  {
+   "id": "por_m03",
+   "kind": "portrait",
+   "file": "/art/por_m03.webp",
+   "prompt": "stylised fictional bust, man, generated variant 4",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "none: drawn from geometric shapes, no photo or reference of any real person",
+   "auto": {
+    "bytes": 3822,
+    "width": 192,
+    "height": 192,
+    "size": true,
+    "contrast": 63.0,
+    "edge": 11.5,
+    "legible": true,
+    "saturation": 60.9,
+    "palette_share": 0.23,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at 76 px; no text; generic shapes, resembles no real person",
+    "note": "pass 2 fixed long hair that read as a beard"
+   },
+   "kept": true
+  },
+  {
+   "id": "por_f03",
+   "kind": "portrait",
+   "file": "/art/por_f03.webp",
+   "prompt": "stylised fictional bust, woman, generated variant 5",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "none: drawn from geometric shapes, no photo or reference of any real person",
+   "auto": {
+    "bytes": 4230,
+    "width": 192,
+    "height": 192,
+    "size": true,
+    "contrast": 49.6,
+    "edge": 9.2,
+    "legible": true,
+    "saturation": 47.7,
+    "palette_share": 0.37,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at 76 px; no text; generic shapes, resembles no real person",
+    "note": "pass 2 fixed long hair that read as a beard"
+   },
+   "kept": true
+  },
+  {
+   "id": "por_m04",
+   "kind": "portrait",
+   "file": "/art/por_m04.webp",
+   "prompt": "stylised fictional bust, man, generated variant 6",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "none: drawn from geometric shapes, no photo or reference of any real person",
+   "auto": {
+    "bytes": 3928,
+    "width": 192,
+    "height": 192,
+    "size": true,
+    "contrast": 66.8,
+    "edge": 11.6,
+    "legible": true,
+    "saturation": 61.3,
+    "palette_share": 0.34,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at 76 px; no text; generic shapes, resembles no real person",
+    "note": "pass 2 fixed long hair that read as a beard"
+   },
+   "kept": true
+  },
+  {
+   "id": "por_f04",
+   "kind": "portrait",
+   "file": "/art/por_f04.webp",
+   "prompt": "stylised fictional bust, woman, generated variant 7",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "none: drawn from geometric shapes, no photo or reference of any real person",
+   "auto": {
+    "bytes": 4088,
+    "width": 192,
+    "height": 192,
+    "size": true,
+    "contrast": 52.3,
+    "edge": 12.5,
+    "legible": true,
+    "saturation": 46.0,
+    "palette_share": 0.34,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at 76 px; no text; generic shapes, resembles no real person",
+    "note": "pass 2 fixed long hair that read as a beard"
+   },
+   "kept": true
+  },
+  {
+   "id": "por_m05",
+   "kind": "portrait",
+   "file": "/art/por_m05.webp",
+   "prompt": "stylised fictional bust, man, generated variant 8",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "none: drawn from geometric shapes, no photo or reference of any real person",
+   "auto": {
+    "bytes": 3816,
+    "width": 192,
+    "height": 192,
+    "size": true,
+    "contrast": 53.8,
+    "edge": 10.0,
+    "legible": true,
+    "saturation": 53.3,
+    "palette_share": 0.21,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at 76 px; no text; generic shapes, resembles no real person",
+    "note": "pass 2 fixed long hair that read as a beard"
+   },
+   "kept": true
+  },
+  {
+   "id": "por_f05",
+   "kind": "portrait",
+   "file": "/art/por_f05.webp",
+   "prompt": "stylised fictional bust, woman, generated variant 9",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "none: drawn from geometric shapes, no photo or reference of any real person",
+   "auto": {
+    "bytes": 4108,
+    "width": 192,
+    "height": 192,
+    "size": true,
+    "contrast": 54.1,
+    "edge": 8.9,
+    "legible": true,
+    "saturation": 59.5,
+    "palette_share": 0.3,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at 76 px; no text; generic shapes, resembles no real person",
+    "note": "pass 2 fixed long hair that read as a beard"
+   },
+   "kept": true
+  },
+  {
+   "id": "por_m06",
+   "kind": "portrait",
+   "file": "/art/por_m06.webp",
+   "prompt": "stylised fictional bust, man, generated variant 10",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "none: drawn from geometric shapes, no photo or reference of any real person",
+   "auto": {
+    "bytes": 4086,
+    "width": 192,
+    "height": 192,
+    "size": true,
+    "contrast": 61.8,
+    "edge": 11.8,
+    "legible": true,
+    "saturation": 52.2,
+    "palette_share": 0.33,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at 76 px; no text; generic shapes, resembles no real person",
+    "note": "pass 2 fixed long hair that read as a beard"
+   },
+   "kept": true
+  },
+  {
+   "id": "por_f06",
+   "kind": "portrait",
+   "file": "/art/por_f06.webp",
+   "prompt": "stylised fictional bust, woman, generated variant 11",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "none: drawn from geometric shapes, no photo or reference of any real person",
+   "auto": {
+    "bytes": 4204,
+    "width": 192,
+    "height": 192,
+    "size": true,
+    "contrast": 48.2,
+    "edge": 7.8,
+    "legible": true,
+    "saturation": 50.5,
+    "palette_share": 0.37,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at 76 px; no text; generic shapes, resembles no real person",
+    "note": "pass 2 fixed long hair that read as a beard"
+   },
+   "kept": true
+  },
+  {
+   "id": "por_m07",
+   "kind": "portrait",
+   "file": "/art/por_m07.webp",
+   "prompt": "stylised fictional bust, man, generated variant 12",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "none: drawn from geometric shapes, no photo or reference of any real person",
+   "auto": {
+    "bytes": 4470,
+    "width": 192,
+    "height": 192,
+    "size": true,
+    "contrast": 64.6,
+    "edge": 16.9,
+    "legible": true,
+    "saturation": 64.0,
+    "palette_share": 0.32,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at 76 px; no text; generic shapes, resembles no real person",
+    "note": "pass 2 fixed long hair that read as a beard"
+   },
+   "kept": true
+  },
+  {
+   "id": "por_f07",
+   "kind": "portrait",
+   "file": "/art/por_f07.webp",
+   "prompt": "stylised fictional bust, woman, generated variant 13",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "none: drawn from geometric shapes, no photo or reference of any real person",
+   "auto": {
+    "bytes": 4118,
+    "width": 192,
+    "height": 192,
+    "size": true,
+    "contrast": 50.5,
+    "edge": 8.3,
+    "legible": true,
+    "saturation": 53.7,
+    "palette_share": 0.36,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at 76 px; no text; generic shapes, resembles no real person",
+    "note": "pass 2 fixed long hair that read as a beard"
+   },
+   "kept": true
+  },
+  {
+   "id": "por_m08",
+   "kind": "portrait",
+   "file": "/art/por_m08.webp",
+   "prompt": "stylised fictional bust, man, generated variant 14",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "none: drawn from geometric shapes, no photo or reference of any real person",
+   "auto": {
+    "bytes": 3922,
+    "width": 192,
+    "height": 192,
+    "size": true,
+    "contrast": 60.6,
+    "edge": 10.0,
+    "legible": true,
+    "saturation": 63.8,
+    "palette_share": 0.24,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at 76 px; no text; generic shapes, resembles no real person",
+    "note": "pass 3: navy suit instead of grey; the first version failed the palette check"
+   },
+   "kept": true
+  },
+  {
+   "id": "por_f08",
+   "kind": "portrait",
+   "file": "/art/por_f08.webp",
+   "prompt": "stylised fictional bust, woman, generated variant 15",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "none: drawn from geometric shapes, no photo or reference of any real person",
+   "auto": {
+    "bytes": 3992,
+    "width": 192,
+    "height": 192,
+    "size": true,
+    "contrast": 50.9,
+    "edge": 9.2,
+    "legible": true,
+    "saturation": 53.1,
+    "palette_share": 0.37,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at 76 px; no text; generic shapes, resembles no real person",
+    "note": "pass 2 fixed long hair that read as a beard"
+   },
+   "kept": true
+  },
+  {
+   "id": "bloc_workers",
+   "kind": "portrait",
+   "file": "/art/bloc_workers.webp",
+   "prompt": "an industrial worker in a hard hat and high-visibility vest",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "none: drawn from geometric shapes, no photo or reference of any real person",
+   "auto": {
+    "bytes": 4748,
+    "width": 192,
+    "height": 192,
+    "size": true,
+    "contrast": 23.8,
+    "edge": 8.1,
+    "legible": true,
+    "saturation": 83.7,
+    "palette_share": 0.35,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at 44 px; no text, flags or symbols; generic shapes, resembles no real person",
+    "note": "hard hat and hi-vis read at 44 px"
+   },
+   "kept": true
+  },
+  {
+   "id": "bloc_rural",
+   "kind": "portrait",
+   "file": "/art/bloc_rural.webp",
+   "prompt": "a farmer in a flat cap and braces",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "none: drawn from geometric shapes, no photo or reference of any real person",
+   "auto": {
+    "bytes": 4660,
+    "width": 192,
+    "height": 192,
+    "size": true,
+    "contrast": 42.2,
+    "edge": 8.8,
+    "legible": true,
+    "saturation": 67.8,
+    "palette_share": 0.16,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at 44 px; no text, flags or symbols; generic shapes, resembles no real person",
+    "note": "flat cap and braces"
+   },
+   "kept": true
+  },
+  {
+   "id": "bloc_publicSector",
+   "kind": "portrait",
+   "file": "/art/bloc_publicSector.webp",
+   "prompt": "a retired teacher in a cardigan and glasses",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "none: drawn from geometric shapes, no photo or reference of any real person",
+   "auto": {
+    "bytes": 4588,
+    "width": 192,
+    "height": 192,
+    "size": true,
+    "contrast": 32.7,
+    "edge": 11.6,
+    "legible": true,
+    "saturation": 40.9,
+    "palette_share": 0.21,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at 44 px; no text, flags or symbols; generic shapes, resembles no real person",
+    "note": "cardigan, glasses, grey hair: retired public servant"
+   },
+   "kept": true
+  },
+  {
+   "id": "bloc_professionals",
+   "kind": "portrait",
+   "file": "/art/bloc_professionals.webp",
+   "prompt": "a young urban professional with a laptop",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "none: drawn from geometric shapes, no photo or reference of any real person",
+   "auto": {
+    "bytes": 3812,
+    "width": 192,
+    "height": 192,
+    "size": true,
+    "contrast": 61.5,
+    "edge": 15.5,
+    "legible": true,
+    "saturation": 59.3,
+    "palette_share": 0.31,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at 44 px; no text, flags or symbols; generic shapes, resembles no real person",
+    "note": "laptop and glasses"
+   },
+   "kept": true
+  },
+  {
+   "id": "bloc_business",
+   "kind": "portrait",
+   "file": "/art/bloc_business.webp",
+   "prompt": "a business owner in a dark suit and gold tie",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "none: drawn from geometric shapes, no photo or reference of any real person",
+   "auto": {
+    "bytes": 4250,
+    "width": 192,
+    "height": 192,
+    "size": true,
+    "contrast": 57.4,
+    "edge": 8.7,
+    "legible": true,
+    "saturation": 51.3,
+    "palette_share": 0.35,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at 44 px; no text, flags or symbols; generic shapes, resembles no real person",
+    "note": "dark suit, gold tie and pin"
+   },
+   "kept": true
+  },
+  {
+   "id": "bloc_traditional",
+   "kind": "portrait",
+   "file": "/art/bloc_traditional.webp",
+   "prompt": "an older woman in her Sunday best with pearls",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "none: drawn from geometric shapes, no photo or reference of any real person",
+   "auto": {
+    "bytes": 4554,
+    "width": 192,
+    "height": 192,
+    "size": true,
+    "contrast": 46.7,
+    "edge": 9.7,
+    "legible": true,
+    "saturation": 47.0,
+    "palette_share": 0.35,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at 44 px; no text, flags or symbols; generic shapes, resembles no real person",
+    "note": "pearls, Sunday best; no religious symbol, to suit every country"
+   },
+   "kept": true
+  },
+  {
+   "id": "bloc_youth",
+   "kind": "portrait",
+   "file": "/art/bloc_youth.webp",
+   "prompt": "a young person in a hoodie, beanie and headphones",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "none: drawn from geometric shapes, no photo or reference of any real person",
+   "auto": {
+    "bytes": 4706,
+    "width": 192,
+    "height": 192,
+    "size": true,
+    "contrast": 63.7,
+    "edge": 12.6,
+    "legible": true,
+    "saturation": 80.9,
+    "palette_share": 0.31,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at 44 px; no text, flags or symbols; generic shapes, resembles no real person",
+    "note": "hoodie, beanie, headphones; hoodie recoloured to the house navy in pass 2"
+   },
+   "kept": true
+  },
+  {
+   "id": "bloc_minority",
+   "kind": "portrait",
+   "file": "/art/bloc_minority.webp",
+   "prompt": "a commuter in a winter coat and scarf",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "none: drawn from geometric shapes, no photo or reference of any real person",
+   "auto": {
+    "bytes": 3656,
+    "width": 192,
+    "height": 192,
+    "size": true,
+    "contrast": 62.0,
+    "edge": 13.8,
+    "legible": true,
+    "saturation": 65.8,
+    "palette_share": 0.34,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at 44 px; no text, flags or symbols; generic shapes, resembles no real person",
+    "note": "winter coat and scarf; deliberately no ethnic or national marker"
+   },
+   "kept": true
+  },
+  {
+   "id": "web_incomeTax",
+   "kind": "web",
+   "file": "/art/web_incomeTax.webp",
+   "prompt": "a wallet with a coin",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "n/a",
+   "auto": {
+    "bytes": 3412,
+    "width": 96,
+    "height": 96,
+    "size": true,
+    "contrast": 73.7,
+    "edge": 10.4,
+    "legible": true,
+    "saturation": 90.0,
+    "palette_share": 0.61,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at 34 px; no text, digits or currency signs; no logos",
+    "note": "glyph on the policy (blue) or statistic (amber) disc"
+   },
+   "kept": true
+  },
+  {
+   "id": "web_corpTax",
+   "kind": "web",
+   "file": "/art/web_corpTax.webp",
+   "prompt": "a factory with a coin",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "n/a",
+   "auto": {
+    "bytes": 3548,
+    "width": 96,
+    "height": 96,
+    "size": true,
+    "contrast": 73.8,
+    "edge": 12.8,
+    "legible": true,
+    "saturation": 85.3,
+    "palette_share": 0.58,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at 34 px; no text, digits or currency signs; no logos",
+    "note": "glyph on the policy (blue) or statistic (amber) disc"
+   },
+   "kept": true
+  },
+  {
+   "id": "web_vat",
+   "kind": "web",
+   "file": "/art/web_vat.webp",
+   "prompt": "a shopping basket",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "n/a",
+   "auto": {
+    "bytes": 3684,
+    "width": 96,
+    "height": 96,
+    "size": true,
+    "contrast": 74.4,
+    "edge": 16.7,
+    "legible": true,
+    "saturation": 87.4,
+    "palette_share": 0.55,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at 34 px; no text, digits or currency signs; no logos",
+    "note": "glyph on the policy (blue) or statistic (amber) disc"
+   },
+   "kept": true
+  },
+  {
+   "id": "web_services",
+   "kind": "web",
+   "file": "/art/web_services.webp",
+   "prompt": "a public building with a heart",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "n/a",
+   "auto": {
+    "bytes": 3388,
+    "width": 96,
+    "height": 96,
+    "size": true,
+    "contrast": 76.2,
+    "edge": 10.9,
+    "legible": true,
+    "saturation": 82.9,
+    "palette_share": 0.62,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at 34 px; no text, digits or currency signs; no logos",
+    "note": "glyph on the policy (blue) or statistic (amber) disc"
+   },
+   "kept": true
+  },
+  {
+   "id": "web_welfare",
+   "kind": "web",
+   "file": "/art/web_welfare.webp",
+   "prompt": "an umbrella sheltering a family",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "n/a",
+   "auto": {
+    "bytes": 3560,
+    "width": 96,
+    "height": 96,
+    "size": true,
+    "contrast": 73.3,
+    "edge": 12.1,
+    "legible": true,
+    "saturation": 83.0,
+    "palette_share": 0.57,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at 34 px; no text, digits or currency signs; no logos",
+    "note": "welfare and partners redrawn in pass 2"
+   },
+   "kept": true
+  },
+  {
+   "id": "web_pensions",
+   "kind": "web",
+   "file": "/art/web_pensions.webp",
+   "prompt": "an older person with a walking stick",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "n/a",
+   "auto": {
+    "bytes": 3342,
+    "width": 96,
+    "height": 96,
+    "size": true,
+    "contrast": 68.9,
+    "edge": 10.0,
+    "legible": true,
+    "saturation": 98.3,
+    "palette_share": 0.48,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at 34 px; no text, digits or currency signs; no logos",
+    "note": "glyph on the policy (blue) or statistic (amber) disc"
+   },
+   "kept": true
+  },
+  {
+   "id": "web_investment",
+   "kind": "web",
+   "file": "/art/web_investment.webp",
+   "prompt": "a construction crane",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "n/a",
+   "auto": {
+    "bytes": 3260,
+    "width": 96,
+    "height": 96,
+    "size": true,
+    "contrast": 70.0,
+    "edge": 14.4,
+    "legible": true,
+    "saturation": 95.4,
+    "palette_share": 0.5,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at 34 px; no text, digits or currency signs; no logos",
+    "note": "glyph on the policy (blue) or statistic (amber) disc"
+   },
+   "kept": true
+  },
+  {
+   "id": "web_labour",
+   "kind": "web",
+   "file": "/art/web_labour.webp",
+   "prompt": "a hard hat",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "n/a",
+   "auto": {
+    "bytes": 3308,
+    "width": 96,
+    "height": 96,
+    "size": true,
+    "contrast": 67.3,
+    "edge": 7.0,
+    "legible": true,
+    "saturation": 104.0,
+    "palette_share": 0.57,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at 34 px; no text, digits or currency signs; no logos",
+    "note": "glyph on the policy (blue) or statistic (amber) disc"
+   },
+   "kept": true
+  },
+  {
+   "id": "web_trade",
+   "kind": "web",
+   "file": "/art/web_trade.webp",
+   "prompt": "a container ship",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "n/a",
+   "auto": {
+    "bytes": 3286,
+    "width": 96,
+    "height": 96,
+    "size": true,
+    "contrast": 71.4,
+    "edge": 9.7,
+    "legible": true,
+    "saturation": 93.3,
+    "palette_share": 0.55,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at 34 px; no text, digits or currency signs; no logos",
+    "note": "glyph on the policy (blue) or statistic (amber) disc"
+   },
+   "kept": true
+  },
+  {
+   "id": "web_finance",
+   "kind": "web",
+   "file": "/art/web_finance.webp",
+   "prompt": "a bank with columns",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "n/a",
+   "auto": {
+    "bytes": 3634,
+    "width": 96,
+    "height": 96,
+    "size": true,
+    "contrast": 72.4,
+    "edge": 19.5,
+    "legible": true,
+    "saturation": 85.9,
+    "palette_share": 0.53,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at 34 px; no text, digits or currency signs; no logos",
+    "note": "glyph on the policy (blue) or statistic (amber) disc"
+   },
+   "kept": true
+  },
+  {
+   "id": "web_centralBank",
+   "kind": "web",
+   "file": "/art/web_centralBank.webp",
+   "prompt": "a gauge with a needle",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "n/a",
+   "auto": {
+    "bytes": 3578,
+    "width": 96,
+    "height": 96,
+    "size": true,
+    "contrast": 69.2,
+    "edge": 10.0,
+    "legible": true,
+    "saturation": 96.9,
+    "palette_share": 0.49,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at 34 px; no text, digits or currency signs; no logos",
+    "note": "glyph on the policy (blue) or statistic (amber) disc"
+   },
+   "kept": true
+  },
+  {
+   "id": "web_social",
+   "kind": "web",
+   "file": "/art/web_social.webp",
+   "prompt": "two figures holding hands",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "n/a",
+   "auto": {
+    "bytes": 3590,
+    "width": 96,
+    "height": 96,
+    "size": true,
+    "contrast": 69.6,
+    "edge": 13.0,
+    "legible": true,
+    "saturation": 96.5,
+    "palette_share": 0.51,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at 34 px; no text, digits or currency signs; no logos",
+    "note": "glyph on the policy (blue) or statistic (amber) disc"
+   },
+   "kept": true
+  },
+  {
+   "id": "web_security",
+   "kind": "web",
+   "file": "/art/web_security.webp",
+   "prompt": "a badge shield",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "n/a",
+   "auto": {
+    "bytes": 3608,
+    "width": 96,
+    "height": 96,
+    "size": true,
+    "contrast": 75.4,
+    "edge": 10.3,
+    "legible": true,
+    "saturation": 83.9,
+    "palette_share": 0.64,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at 34 px; no text, digits or currency signs; no logos",
+    "note": "glyph on the policy (blue) or statistic (amber) disc"
+   },
+   "kept": true
+  },
+  {
+   "id": "web_gdp",
+   "kind": "web",
+   "file": "/art/web_gdp.webp",
+   "prompt": "rising bars",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "n/a",
+   "auto": {
+    "bytes": 3384,
+    "width": 96,
+    "height": 96,
+    "size": true,
+    "contrast": 60.2,
+    "edge": 10.8,
+    "legible": true,
+    "saturation": 105.4,
+    "palette_share": 0.64,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at 34 px; no text, digits or currency signs; no logos",
+    "note": "glyph on the policy (blue) or statistic (amber) disc"
+   },
+   "kept": true
+  },
+  {
+   "id": "web_u",
+   "kind": "web",
+   "file": "/art/web_u.webp",
+   "prompt": "an empty office chair",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "n/a",
+   "auto": {
+    "bytes": 3476,
+    "width": 96,
+    "height": 96,
+    "size": true,
+    "contrast": 62.4,
+    "edge": 9.4,
+    "legible": true,
+    "saturation": 101.5,
+    "palette_share": 0.65,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at 34 px; no text, digits or currency signs; no logos",
+    "note": "glyph on the policy (blue) or statistic (amber) disc"
+   },
+   "kept": true
+  },
+  {
+   "id": "web_pi",
+   "kind": "web",
+   "file": "/art/web_pi.webp",
+   "prompt": "a price tag with an upward arrow",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "n/a",
+   "auto": {
+    "bytes": 3598,
+    "width": 96,
+    "height": 96,
+    "size": true,
+    "contrast": 64.7,
+    "edge": 11.9,
+    "legible": true,
+    "saturation": 97.2,
+    "palette_share": 0.67,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at 34 px; no text, digits or currency signs; no logos",
+    "note": "glyph on the policy (blue) or statistic (amber) disc"
+   },
+   "kept": true
+  },
+  {
+   "id": "web_deficit",
+   "kind": "web",
+   "file": "/art/web_deficit.webp",
+   "prompt": "a cracked piggy bank",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "n/a",
+   "auto": {
+    "bytes": 3540,
+    "width": 96,
+    "height": 96,
+    "size": true,
+    "contrast": 54.9,
+    "edge": 7.3,
+    "legible": true,
+    "saturation": 106.2,
+    "palette_share": 0.54,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at 34 px; no text, digits or currency signs; no logos",
+    "note": "glyph on the policy (blue) or statistic (amber) disc"
+   },
+   "kept": true
+  },
+  {
+   "id": "web_debt",
+   "kind": "web",
+   "file": "/art/web_debt.webp",
+   "prompt": "a heavy weight with a chain",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "n/a",
+   "auto": {
+    "bytes": 3582,
+    "width": 96,
+    "height": 96,
+    "size": true,
+    "contrast": 63.6,
+    "edge": 9.3,
+    "legible": true,
+    "saturation": 98.0,
+    "palette_share": 0.66,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at 34 px; no text, digits or currency signs; no logos",
+    "note": "glyph on the policy (blue) or statistic (amber) disc"
+   },
+   "kept": true
+  },
+  {
+   "id": "web_gini",
+   "kind": "web",
+   "file": "/art/web_gini.webp",
+   "prompt": "unbalanced scales",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "n/a",
+   "auto": {
+    "bytes": 3706,
+    "width": 96,
+    "height": 96,
+    "size": true,
+    "contrast": 59.1,
+    "edge": 12.2,
+    "legible": true,
+    "saturation": 107.7,
+    "palette_share": 0.6,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at 34 px; no text, digits or currency signs; no logos",
+    "note": "glyph on the policy (blue) or statistic (amber) disc"
+   },
+   "kept": true
+  },
+  {
+   "id": "web_norms",
+   "kind": "web",
+   "file": "/art/web_norms.webp",
+   "prompt": "a ballot going into a box",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "n/a",
+   "auto": {
+    "bytes": 3372,
+    "width": 96,
+    "height": 96,
+    "size": true,
+    "contrast": 64.9,
+    "edge": 11.2,
+    "legible": true,
+    "saturation": 94.8,
+    "palette_share": 0.65,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at 34 px; no text, digits or currency signs; no logos",
+    "note": "glyph on the policy (blue) or statistic (amber) disc"
+   },
+   "kept": true
+  },
+  {
+   "id": "web_spread",
+   "kind": "web",
+   "file": "/art/web_spread.webp",
+   "prompt": "a jagged chart rising",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "n/a",
+   "auto": {
+    "bytes": 3406,
+    "width": 96,
+    "height": 96,
+    "size": true,
+    "contrast": 55.6,
+    "edge": 9.6,
+    "legible": true,
+    "saturation": 118.3,
+    "palette_share": 0.63,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at 34 px; no text, digits or currency signs; no logos",
+    "note": "glyph on the policy (blue) or statistic (amber) disc"
+   },
+   "kept": true
+  },
+  {
+   "id": "web_farm",
+   "kind": "web",
+   "file": "/art/web_farm.webp",
+   "prompt": "a tractor beside a wind turbine",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "n/a",
+   "auto": {
+    "bytes": 3738,
+    "width": 96,
+    "height": 96,
+    "size": true,
+    "contrast": 59.6,
+    "edge": 13.3,
+    "legible": true,
+    "saturation": 112.8,
+    "palette_share": 0.62,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at 22 px; no text",
+    "note": "farming and energy sector: tractor and wind turbine"
+   },
+   "kept": true
+  },
+  {
+   "id": "web_partners",
+   "kind": "web",
+   "file": "/art/web_partners.webp",
+   "prompt": "a handshake",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "n/a",
+   "auto": {
+    "bytes": 3474,
+    "width": 96,
+    "height": 96,
+    "size": true,
+    "contrast": 57.7,
+    "edge": 5.3,
+    "legible": true,
+    "saturation": 108.4,
+    "palette_share": 0.65,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at 34 px; no text, digits or currency signs; no logos",
+    "note": "welfare and partners redrawn in pass 2"
+   },
+   "kept": true
+  },
+  {
+   "id": "per_trust",
+   "kind": "icon",
+   "file": "/art/per_trust.webp",
+   "prompt": "two hands shaking on a blue disc",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "n/a",
+   "auto": {
+    "bytes": 4750,
+    "width": 128,
+    "height": 128,
+    "size": true,
+    "contrast": 60.8,
+    "edge": 6.7,
+    "legible": true,
+    "saturation": 110.1,
+    "palette_share": 0.31,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at 40 px; no text or logos",
+    "note": "handshake reads at 40 px"
+   },
+   "kept": true
+  },
+  {
+   "id": "per_strength",
+   "kind": "icon",
+   "file": "/art/per_strength.webp",
+   "prompt": "a shield with a gold chevron on a red disc",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "n/a",
+   "auto": {
+    "bytes": 5638,
+    "width": 128,
+    "height": 128,
+    "size": true,
+    "contrast": 72.7,
+    "edge": 21.7,
+    "legible": true,
+    "saturation": 100.5,
+    "palette_share": 0.7,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at 40 px; no text or logos",
+    "note": "shield with chevron; no heraldry of any real state"
+   },
+   "kept": true
+  },
+  {
+   "id": "per_compassion",
+   "kind": "icon",
+   "file": "/art/per_compassion.webp",
+   "prompt": "a heart on a green disc",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "n/a",
+   "auto": {
+    "bytes": 4522,
+    "width": 128,
+    "height": 128,
+    "size": true,
+    "contrast": 53.7,
+    "edge": 3.4,
+    "legible": true,
+    "saturation": 103.9,
+    "palette_share": 0.33,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review of contact sheets)",
+    "date": "2026-12-10",
+    "checks": "style fits; reads at 40 px; no text or logos",
+    "note": "plain heart"
+   },
+   "kept": true
+  },
+  {
+   "id": "cty_uk",
+   "kind": "card",
+   "file": "/art/cty_uk.webp",
+   "prompt": "a clock tower beside a river at dusk, a red bus crossing the bridge, terraced houses",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "n/a",
+   "auto": {
+    "bytes": 5370,
+    "width": 480,
+    "height": 270,
+    "size": true,
+    "contrast": 46.4,
+    "edge": 21.7,
+    "legible": true,
+    "saturation": 79.8,
+    "palette_share": 0.3,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review)",
+    "date": "2026-12-11",
+    "checks": "style fits; reads at card size; no text, flags or logos"
+   },
+   "kept": true
+  },
+  {
+   "id": "cty_finland",
+   "kind": "card",
+   "file": "/art/cty_finland.webp",
+   "prompt": "a lake among birch and spruce forest at dusk, a red wooden sauna on the shore",
+   "source": "tools/art/paint.py",
+   "licence": "project-owned (original, code-drawn)",
+   "likeness": "n/a",
+   "auto": {
+    "bytes": 6534,
+    "width": 480,
+    "height": 270,
+    "size": true,
+    "contrast": 39.2,
+    "edge": 20.1,
+    "legible": true,
+    "saturation": 92.8,
+    "palette_share": 0.25,
+    "style": true,
+    "no_text": true
+   },
+   "review": {
+    "verdict": "keep",
+    "by": "Claude (visual review)",
+    "date": "2026-12-11",
+    "checks": "style fits; reads at card size; no text, flags or logos"
+   },
+   "kept": true
+  }
+ ]
+}
